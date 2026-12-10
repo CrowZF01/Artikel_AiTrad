@@ -51,6 +51,7 @@ Semua angka eksperimen ditaruh di satu file supaya skenario sensitivitas cukup m
 | `GAP` | 5 | Purging gap = horizon |
 | `CV_FOLDS` | 5 | `TimeSeriesSplit(n_splits=5, gap=5)` |
 | `CV_SCORING` | `balanced_accuracy` | Kriteria pemilihan hyperparameter |
+| `USE_SAVED_PARAMS` | `True` | `True`: pakai `best_params.json` (Run All sekitar 1 menit). `False`: GridSearch ulang (sekitar 50 menit). Hasilnya identik. |
 | `RANDOM_STATE` | 42 | |
 | `INIT_CASH` | 100.000.000 | Per saham |
 | `SIZE` | 0,95 | 95% dari kas tersedia |
@@ -219,6 +220,16 @@ Satu parameter diubah per skenario, sementara yang lain tetap di nilai dasar.
 
 - Fitur final dan hyperparameter terbaik diambil dari baseline (tidak di-tuning ulang).
 - **Output:** `outputs/tables/sensitivity.csv` (mean accuracy, mean balanced accuracy, dan mean return per skenario per model).
+
+### Tahap 10 — Visualisasi Sinyal & Daftar Transaksi
+Menampilkan apa yang sebenarnya dilakukan model di periode backtesting:
+- `outputs/figures/sinyal/sinyal_{KODE}.png`: harga dengan ▲ beli dan ▼ jual, RF di atas dan MLP di bawah, satu file per saham.
+- `outputs/figures/sinyal_semua_saham.png`: ringkasan 8 saham × 2 model (untuk lampiran).
+- `outputs/tables/daftar_transaksi.csv`: setiap transaksi (tanggal, harga masuk dan keluar, hari ditahan, return, PnL, alasan keluar: Sinyal Sell / Take Profit / Stop Loss / Akhir Periode).
+- `outputs/tables/sinyal_harian.csv`: prediksi Buy/Sell setiap hari.
+- `outputs/tables/ringkasan_alasan_keluar.csv` dan `proporsi_sinyal_buy.csv`.
+
+> Stop loss dan take profit dicek pada **harga penutupan** (data harian), sehingga kerugian aktual bisa melewati 4%. Rata-rata transaksi yang kena stop loss rugi sekitar 7–7,5%. Ini perlu disebut di bagian keterbatasan.
 
 ## 6. Cara Menjalankan
 
