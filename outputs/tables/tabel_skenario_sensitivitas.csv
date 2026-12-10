@@ -1,0 +1,8 @@
+Skenario,Buy,Sell,Horizon,Fee/Order
+Baseline,0.01,-0.005,5,0.0025
+Threshold Rendah,0.0075,-0.00375,5,0.0025
+Threshold Tinggi,0.015,-0.0075,5,0.0025
+Fee Rendah,0.01,-0.005,5,0.0015
+Fee Tinggi,0.01,-0.005,5,0.0035
+Horizon Pendek,0.01,-0.005,3,0.0025
+Horizon Panjang,0.01,-0.005,10,0.0025
