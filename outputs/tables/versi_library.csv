@@ -1,10 +1,10 @@
 Library,Versi
-Python,3.12.10
+Python,3.12.8
 yfinance,1.8.0
 pandas,2.3.3
-NumPy,1.26.4
+NumPy,2.2.6
 pandas-ta,0.4.71b0
-SciPy,1.17.1
+SciPy,1.18.1
 scikit-learn,1.10.0
 vectorbt,1.0.0
 matplotlib,3.11.2

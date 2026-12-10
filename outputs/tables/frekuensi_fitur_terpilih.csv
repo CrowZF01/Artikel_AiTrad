@@ -1,12 +1,12 @@
 Fitur,Kelompok,Frekuensi Terpilih
 OBV,Volume,6
-RSI_14,Momentum,5
 NATR_14,Volatilitas,5
 EMA_20,Tren,3
 ADX_14,Tren,3
+RSI_14,Momentum,3
+CCI_20,Momentum,3
 BB_WIDTH,Volatilitas,3
 SMA_20,Tren,2
 ROC_5,Momentum,2
 VOL_CHANGE,Volume,2
-CCI_20,Momentum,1
 ATR_14,Volatilitas,0

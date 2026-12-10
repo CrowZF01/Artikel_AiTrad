@@ -42,30 +42,30 @@
   "MDKA.JK": {
     "RF": {
       "class_weight": "balanced",
-      "criterion": "entropy",
-      "max_depth": 9,
+      "criterion": "gini",
+      "max_depth": 3,
       "max_features": "sqrt",
-      "min_samples_leaf": 3,
+      "min_samples_leaf": 2,
       "min_samples_split": 2,
       "n_estimators": 150
     },
     "MLP": {
       "activation": "relu",
-      "alpha": 0.0001,
+      "alpha": 0.01,
       "hidden_layer_sizes": [
-        64,
-        32
+        32,
+        16
       ],
-      "learning_rate_init": 0.001
+      "learning_rate_init": 0.01
     }
   },
   "BRMS.JK": {
     "RF": {
-      "class_weight": "balanced",
+      "class_weight": "balanced_subsample",
       "criterion": "gini",
       "max_depth": 3,
       "max_features": "sqrt",
-      "min_samples_leaf": 3,
+      "min_samples_leaf": 1,
       "min_samples_split": 2,
       "n_estimators": 150
     },
@@ -99,29 +99,9 @@
   },
   "TINS.JK": {
     "RF": {
-      "class_weight": "balanced",
-      "criterion": "gini",
-      "max_depth": 3,
-      "max_features": "sqrt",
-      "min_samples_leaf": 1,
-      "min_samples_split": 6,
-      "n_estimators": 150
-    },
-    "MLP": {
-      "activation": "relu",
-      "alpha": 0.0001,
-      "hidden_layer_sizes": [
-        64,
-        32
-      ],
-      "learning_rate_init": 0.01
-    }
-  },
-  "INTP.JK": {
-    "RF": {
       "class_weight": "balanced_subsample",
       "criterion": "gini",
-      "max_depth": 7,
+      "max_depth": 3,
       "max_features": "sqrt",
       "min_samples_leaf": 1,
       "min_samples_split": 6,
@@ -129,6 +109,26 @@
     },
     "MLP": {
       "activation": "relu",
+      "alpha": 0.01,
+      "hidden_layer_sizes": [
+        64,
+        32
+      ],
+      "learning_rate_init": 0.001
+    }
+  },
+  "INTP.JK": {
+    "RF": {
+      "class_weight": "balanced",
+      "criterion": "gini",
+      "max_depth": 5,
+      "max_features": "sqrt",
+      "min_samples_leaf": 2,
+      "min_samples_split": 2,
+      "n_estimators": 100
+    },
+    "MLP": {
+      "activation": "tanh",
       "alpha": 0.0001,
       "hidden_layer_sizes": [
         16
