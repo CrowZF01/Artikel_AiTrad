@@ -1,0 +1,9 @@
+Model,Alasan Keluar,Jumlah,Rata-rata Return (%)
+MLP,Akhir Periode,46,-4.647
+MLP,Sinyal Sell,1303,-0.059
+MLP,Stop Loss,1131,-8.111
+MLP,Take Profit,380,12.821
+RF,Akhir Periode,100,-5.262
+RF,Sinyal Sell,3760,-0.144
+RF,Stop Loss,2011,-7.658
+RF,Take Profit,769,12.4
